@@ -52,3 +52,17 @@ h2{font-size:21px}
 .crown{font-size:90px;animation:bob 1.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-10px) rotate(-6deg)}}
 @media(prefers-reduced-motion:reduce){.crown{animation:none}}
+
+/* ===== title screen (full-screen artwork) ===== */
+body.wide{background:#0c1830}
+body.wide #app{max-width:none;padding:0;gap:0}
+.stage{position:relative;width:min(100vw,calc(100vh*1344/756));margin:0 auto}
+.stage img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.hs{position:absolute;background:transparent;border:0;border-radius:12px;cursor:pointer;transition:box-shadow .15s,background .15s;font:inherit}
+.hs:hover,.hs:focus-visible{background:#ffffff18;box-shadow:0 0 0 3px #ffe28a,0 0 22px 6px #ffd45a88;outline:0}
+.hs:active{transform:scale(.97)}
+#snd span{position:absolute;left:50%;bottom:130%;transform:translateX(-50%);white-space:nowrap;font-size:clamp(10px,1.4vw,15px);background:#000a;color:#fff;border-radius:10px;padding:2px 10px;pointer-events:none}
+#snd span:empty{display:none}
+.overlay{position:fixed;inset:0;background:#000a;display:flex;align-items:center;justify-content:center;padding:16px;z-index:10}
+.overlay .panel{max-width:440px;width:100%}
+.how{text-align:left;display:flex;flex-direction:column;gap:8px;font-size:16px}
